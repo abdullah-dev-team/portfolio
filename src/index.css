@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+body {
+  background: linear-gradient(135deg, #2d0538 0%, #1a0a2e 40%, #0f1b3d 70%, #062a33 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+/* ===== New "Molten Gold & Rose" theme (added on top, nothing above removed) ===== */
+@theme {
+  --color-purple-400: #ff6b9d;
+  --color-purple-500: #ff3d7f;
+  --color-purple-600: #e0245e;
+  --color-purple-900: #4a0e24;
+  --color-purple-950: #1f0610;
+  --color-blue-400: #ff9f43;
+  --color-blue-500: #ff7a1a;
+  --color-blue-600: #e85d04;
+  --color-sky-400: #ffcf6b;
+  --color-amber-300: #ffe1a8;
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Syne", Georgia, serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  background:
+    radial-gradient(ellipse 60% 50% at 10% 0%, rgba(255, 61, 127, 0.18), transparent 60%),
+    radial-gradient(ellipse 50% 40% at 95% 30%, rgba(255, 181, 71, 0.16), transparent 60%),
+    radial-gradient(ellipse 60% 50% at 50% 100%, rgba(232, 93, 4, 0.14), transparent 60%),
+    #0d0604;
+  background-attachment: fixed;
+  color: #fff4e6;
+}
+
+/* subtle film grain */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+h1, h2, h3 { font-family: "Syne", "Outfit", sans-serif; letter-spacing: -0.01em; }
+
+::selection { background: #ff3d7f; color: #fff; }
+
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #0d0604; }
+::-webkit-scrollbar-thumb { background: linear-gradient(#ffb547, #ff3d7f); border-radius: 10px; }
+
+/* animated gradient text for every gradient heading */
+.bg-clip-text {
+  background-size: 200% auto;
+  animation: shine 5s linear infinite;
+}
+@keyframes shine { to { background-position: 200% center; } }
+
+/* glassy lift on images */
+img { transition: transform .6s cubic-bezier(.2,.8,.2,1), box-shadow .6s; }
+img:hover { transform: translateY(-6px) rotate(-1deg); box-shadow: 0 25px 60px -15px rgba(255, 61, 127, 0.55); }
+
+@keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+@keyframes spinSlow { to { transform: rotate(360deg); } }
+.animate-floaty { animation: floaty 6s ease-in-out infinite; }
+.animate-spin-slow { animation: spinSlow 18s linear infinite; }
