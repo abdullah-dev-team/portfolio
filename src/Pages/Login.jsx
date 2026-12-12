@@ -8,12 +8,20 @@ const Login = () => {
   // Load reviews from localStorage (or seed with one default review)
   const [reviews, setReviews] = useState(() => {
     try {
-      const saved = localStorage.getItem('portfolio_reviews')
+      const saved = localStorage.getItem('portfolio_reviews_v2')
       return saved ? JSON.parse(saved) : [
         {
-          name: 'Abdullah',
+          id: 1,
+          name: 'Rehan Shah',
           role: 'Client',
           text: "Abdullah's portfolio is a perfect blend of clean code and stunning design. Every project feels polished and thoughtful.",
+          rating: 5,
+        },
+        {
+          id: 2,
+          name: 'Zohaib',
+          role: 'Client',
+          text: "Great work and very professional. Abdullah delivered clean designs on time and was easy to work with. Highly recommended!",
           rating: 5,
         },
       ]
@@ -28,7 +36,7 @@ const Login = () => {
 
   // Persist reviews to localStorage on every change
   useEffect(() => {
-    localStorage.setItem('portfolio_reviews', JSON.stringify(reviews))
+    localStorage.setItem('portfolio_reviews_v2', JSON.stringify(reviews))
   }, [reviews])
 
   const handleSubmitReview = (e) => {
