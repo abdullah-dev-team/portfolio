@@ -132,6 +132,7 @@ const Footer = () => {
                 'Python Programming',
                 'C++ Programming',
                 'C# Development',
+              'MERN Stack Development',
               ].map((service, i) => (
                 <li
                   key={i}

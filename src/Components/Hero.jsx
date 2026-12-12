@@ -30,14 +30,14 @@ const Hero = () => {
           <div className='mt-5 text-xl sm:text-2xl font-semibold'>
             <ReactTyped
               className='text-[#ffb547]'
-              strings={["Graphic Designer", "MS Word Expert", "Python Programmer", "C++ Developer", "C# Developer"]}
+              strings={["Graphic Designer", "MS Word Expert", "Python Programmer", "C++ Developer", "C# Developer", "MERN Stack Developer"]}
               typeSpeed={45}
               backSpeed={35}
               loop
             />
           </div>
           <p className='mt-6 max-w-[540px] text-[#ffe1a8]/70 leading-relaxed text-base sm:text-lg'>
-            I design eye-catching visuals and build clean software. From polished MS Word documents to programs in Python, C++ and C#, I turn ideas into work that looks great and runs well.
+            I design eye-catching visuals and build clean software. From polished MS Word documents to programs in Python, C++ and C#, to full-stack web apps with the MERN stack, I turn ideas into work that looks great and runs well.
           </p>
           <div className='mt-8 flex flex-wrap gap-3'>
             <a href='#contact' className='group inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-bold text-[#140905] bg-gradient-to-r from-[#ffb547] to-[#ff3d7f] hover:-translate-y-1 hover:shadow-[0_12px_35px_rgba(255,61,127,0.55)] transition-all duration-300'>

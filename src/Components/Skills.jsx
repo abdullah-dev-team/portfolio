@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react'
-import { FaPaintBrush, FaFileWord, FaPython } from 'react-icons/fa'
+import { FaPaintBrush, FaFileWord, FaPython, FaReact } from 'react-icons/fa'
 import { TbBrandCpp, TbBrandCSharp } from 'react-icons/tb'
 
 const skills = [
@@ -8,6 +8,7 @@ const skills = [
   { name: 'Python', level: 80, icon: FaPython, from: '#ffb547', to: '#ff3d7f' },
   { name: 'C++', level: 85, icon: TbBrandCpp, from: '#ff3d7f', to: '#ff7a1a' },
   { name: 'C#', level: 75, icon: TbBrandCSharp, from: '#ffd166', to: '#ff3d7f' },
+  { name: 'MERN Stack', level: 78, icon: FaReact, from: '#ff7a1a', to: '#ff3d7f' },
 ]
 
 const Skills = () => {
@@ -28,7 +29,7 @@ const Skills = () => {
           My <span className='bg-gradient-to-r from-[#ffb547] via-[#ff7a1a] to-[#ff3d7f] bg-clip-text text-transparent'>Skills</span>
         </h2>
 
-        <div className='grid sm:grid-cols-2 lg:grid-cols-5 gap-5 mt-10'>
+        <div className='grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-10'>
           {skills.map((s, i) => {
             const Icon = s.icon
             return (
